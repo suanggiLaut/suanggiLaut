@@ -39,13 +39,13 @@ philosophy: "Controlled chaos today, zero panic tomorrow."
 
 ---
 
-### Engineering & Web Projects
+### Selected Tools & Platforms
 
-| Project | Description | Stack |
+| Project | Description | Focus |
 | :--- | :--- | :--- |
-| **[SuanggiCrypt](https://github.com/suanggiLaut/SuanggiCrypt)** | Custom cryptography & encryption utility built for secure data transformation and cryptographic exploration. | `Cryptography` `Security` |
-| **[indonesia-wildfire-map](https://github.com/suanggiLaut/indonesia-wildfire-map)** | Real-time interactive wildfire hotspot monitoring map across 38 Indonesian provinces powered by NASA FIRMS satellite data. | `Next.js` `TypeScript` `Leaflet` |
-| **[Bajak Langit](https://bajak-langit.suanggilaut.dev/)** | Live web application deployed on `suanggilaut.dev`. | `Web App` `Fullstack` |
+| **[SuanggiCrypt](https://github.com/suanggiLaut/SuanggiCrypt)** | Custom cryptography & encryption toolkit for secure file/message transformation, cipher experimentation, and cryptographic security workflows. | `Cryptography` `Encryption` `Security` |
+| **[bajak-langit](https://github.com/suanggiLaut/bajak-langit)** | **Indonesia Space Threat Intel** — Defensive OSINT & threat intelligence platform for exploring public satellite ground station data and identifying cyber security risks. | `Space OSINT` `Threat Intel` `Defensive` |
+| **[indonesia-wildfire-map](https://github.com/suanggiLaut/indonesia-wildfire-map)** | Real-time interactive wildfire hotspot monitoring map across 38 Indonesian provinces powered by NASA FIRMS satellite data (VIIRS & MODIS). | `Next.js` `TypeScript` `Leaflet` |
 
 ---
 
