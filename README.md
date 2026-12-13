@@ -5,7 +5,7 @@
 <h1 align="center">suanggiLaut</h1>
 
 <p align="center">
-  <strong>Offensive Security Engineer · Fullstack Developer · Co-Builder at <a href="https://github.com/SNR-Labs">SNR-Labs</a></strong>
+  <strong>Offensive Security · Fullstack Developer · Co-Builder at <a href="https://github.com/SNR-Labs">SNR-Labs</a></strong>
 </p>
 
 <p align="center">
