@@ -44,8 +44,8 @@ philosophy: "Controlled chaos today, zero panic tomorrow."
 | Project | Description | Focus |
 | :--- | :--- | :--- |
 | **[SuanggiCrypt](https://github.com/suanggiLaut/SuanggiCrypt)** | Custom cryptography & encryption toolkit for secure file/message transformation, cipher experimentation, and cryptographic security workflows. | `Cryptography` `Encryption` `Security` |
-| **[bajak-langit](https://github.com/suanggiLaut/bajak-langit)** | **Indonesia Space Threat Intel** — Defensive OSINT & threat intelligence platform for exploring public satellite ground station data and identifying cyber security risks. | `Space OSINT` `Threat Intel` `Defensive` |
-| **[indonesia-wildfire-map](https://github.com/suanggiLaut/indonesia-wildfire-map)** | Real-time interactive wildfire hotspot monitoring map across 38 Indonesian provinces powered by NASA FIRMS satellite data (VIIRS & MODIS). | `Next.js` `TypeScript` `Leaflet` |
+| **[bajak-langit](https://github.com/suanggiLaut/bajak-langit)** | **Indonesia Space Threat Intel** Defensive OSINT & threat intelligence platform for exploring public satellite ground station data and identifying cyber security risks. | `Space OSINT` `Threat Intel` `Defensive` |
+| **[indonesia-wildfire-map](https://github.com/suanggiLaut/indonesia-wildfire-map)** | Real time interactive wildfire hotspot monitoring map across 38 Indonesian provinces powered by NASA FIRMS satellite data (VIIRS & MODIS). | `Next.js` `TypeScript` `Leaflet` |
 
 ---
 
@@ -54,8 +54,8 @@ philosophy: "Controlled chaos today, zero panic tomorrow."
 | Domain | Tools & Technologies |
 | :--- | :--- |
 | **Offensive** | Burp Suite, Nuclei, Nmap, ffuf, SQLMap, Metasploit, Custom Python/Bash Tooling |
-| **Defensive** | CrowdStrike, Cloudflare, OpenCTI, Wazuh / ELK, InsightVM, Semgrep, Trivy |
-| **Engineering** | Python, TypeScript, Next.js / React, Node.js, PHP 8.3, PostgreSQL / MySQL, Docker |
+| **Defensive** | CrowdStrike, Cloudflare, OpenCTI, Coraza, Wazuh / ELK, InsightVM, Semgrep, Trivy |
+| **Engineering** | Python, Next.js, Node.js, PHP, Go, PostgreSQL / MySQL, Docker |
 
 ---
 
