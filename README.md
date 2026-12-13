@@ -34,7 +34,7 @@ philosophy: "Controlled chaos today, zero panic tomorrow."
 | Project | Description | Focus |
 | :--- | :--- | :--- |
 | **[suanggipector](https://github.com/suanggiLaut/suanggipector-blackhat-arsenal)** | Next-gen JavaScript reconnaissance scanner with deep chunk discovery, AST diffing, shadow API watching, and OpenAPI/GraphQL reconstruction. | `AppSec` `JS Recon` `Python` |
-| **[mcp-spector](https://github.com/SNR-Labs/mcp-spector)** | Security auditor for MCP servers & AI agents — detects tool poisoning, toxic tool-chains, schema flaws, and misconfigurations. | `AI Security` `MCP` `Python` |
+| **[mcp-spector](https://github.com/SNR-Labs/mcp-spector)** | Security auditor for MCP servers & AI agents detects tool poisoning, toxic tool-chains, schema flaws, and misconfigurations. | `AI Security` `MCP` `Python` |
 | **[orca-pro-skills](https://github.com/SNR-Labs/orca-pro-skills)** | Curated defensive verification & exploit-validation skill packs for sandboxed white-box security auditing at SNR-Labs. | `White-Box` `ASVS` `Research` |
 
 ---
